@@ -54,7 +54,7 @@ After deploying, submit your URL to Google Search Console:
 👉 https://search.google.com/search-console
 
 ## 📞 Contact
-- Email: gudinaboagel@gmail.com
-- Phone: +251 983 253 875
+- Email: gudinabogale@gmail.com
+- Phone: +251 983 253 875 / 0712751780
 - GitHub: https://github.com/gudinabogale-cloud
 - LinkedIn: https://www.linkedin.com/in/gudina-bogale-524b67365/
